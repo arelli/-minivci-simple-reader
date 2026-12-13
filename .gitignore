@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.o
+drivers/mvci/src/*.dll
+recordings/
+labels.json
+last_protocol.txt
+selftest.txt
+.venv/
